@@ -1,6 +1,6 @@
 
 import React, { useState, useEffect } from 'react';
-import { PROJECTS } from './constants';
+import { PROJECTS, SKILLS } from './constants';
 import InfiniteSkills from './components/InfiniteSkills';
 import ProjectCard from './components/ProjectCard';
 import personalImg from './personal.png';
@@ -138,7 +138,10 @@ const App: React.FC = () => {
 
               {/* Description */}
               <p className="text-slate-400 text-base sm:text-lg leading-relaxed max-w-lg font-medium">
-                I craft elegant, high-performance web applications using React, Next.js, Node.js & PostgreSQL. Passionate about clean code and intuitive design.
+                I am a highly motivated Frontend Developer with over three years of experience in building dynamic and responsive web
+                applications. I collaborate effectively with my team, ensuring project success through strong communication and a commitment
+                to best practices. I'm skilled in HTML5, CSS3, JavaScript, TypeScript, React, and Next.js, and I thrive on learning new
+                technologies to enhance my work
               </p>
 
               {/* Buttons */}
@@ -163,9 +166,9 @@ const App: React.FC = () => {
               {/* Stats row */}
               <div className="flex items-center gap-6 sm:gap-8 pt-4 border-t border-white/5">
                 {[
-                  { value: '1+', label: 'Years Exp.' },
-                  { value: '10+', label: 'Projects' },
-                  { value: '5+', label: 'Technologies' },
+                  { value: '3+', label: 'Years Exp.' },
+                  { value: `${PROJECTS.length}+`, label: 'Projects' },
+                  { value: `${SKILLS.length}+`, label: 'Technologies' },
                 ].map(stat => (
                   <div key={stat.label}>
                     <p className="text-xl sm:text-2xl font-black text-white">{stat.value}</p>
